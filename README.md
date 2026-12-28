@@ -2,7 +2,7 @@
 
 > **Five original moods for your Claude chats.**
 
-Give [Claude](https://claude.ai) a fresh look in Chrome with five original themes: from a moonlit ocean to a neon Tokyo night. They change the mood—not how Claude works.
+Give [Claude](https://claude.ai) a fresh look in Chrome with five original themes: from a moonlit ocean to a neon Tokyo night. They change the mood—not how Claude works. You can also personalize a theme with your own image.
 
 ![Cozy Skins preview](preview.png)
 
@@ -29,6 +29,10 @@ Choose a theme from the extension menu. Pause its motion any time; the extension
 5. Click the extension icon to choose a theme, pause its animation, or turn it off.
 
 Requires Chrome 111 or later. Claude's dark theme is recommended.
+
+## 🎨 Make it yours with your own image
+
+Want a background that feels more personal? Replace a theme's SVG scene in `cozy-skins-chrome/skins/themes.js` with your own SVG artwork (or an image embedded in SVG), then reload the unpacked extension at `chrome://extensions` and refresh Claude. This is a manual customization—the current version does not include an image-upload button. Use artwork you own or have permission to use.
 
 ## 🔒 Privacy, no surprises
 
