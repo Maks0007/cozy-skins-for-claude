@@ -1,0 +1,26 @@
+{
+  "description": {
+    "message": "Festive skins for claude.ai: background, colors and message frames. Unofficial fan project, not made by Anthropic."
+  },
+  "skin": {
+    "message": "Skin"
+  },
+  "christmas": {
+    "message": "Christmas"
+  },
+  "off": {
+    "message": "Off"
+  },
+  "snow": {
+    "message": "Falling snow"
+  },
+  "hint": {
+    "message": "Looks best with the dark theme in Claude's settings."
+  },
+  "open": {
+    "message": "Open claude.ai"
+  },
+  "unofficial": {
+    "message": "Unofficial fan project, not made by Anthropic."
+  }
+}

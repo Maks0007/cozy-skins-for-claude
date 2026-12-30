@@ -1,0 +1,229 @@
+/* Christmas skin for claude.ai. Every rule needs data-cozy-skin="christmas" on <html>, which
+   content.js sets, so turning the skin off gives the site its own look back.
+   Frames are drawn with shadows, not borders or padding: nothing on the page moves.
+   The orange of the Claude logo (--accent-brand, --brand-*, --cds-clay) is left alone on purpose. */
+@media screen {
+  /* Colors. The site keeps its palette in these variables, in several layers */
+  :root[data-cozy-skin='christmas'],
+  :root[data-cozy-skin='christmas']
+    :is(body, main, [data-theme], [data-mode], .cds-root, .epitaxy-root, .dframe-root, .dframe-sidebar, .dframe-content, .dframe-card) {
+    --bg-000: 160.5 45.3% 18.6% !important;
+    --bg-100: 164.2 51.4% 14.5% !important;
+    --bg-200: 164.4 47.4% 11.2% !important;
+    --bg-300: 165.0 50.0% 9.4% !important;
+    --bg-400: 166.7 52.9% 6.7% !important;
+    --bg-500: 166.7 52.9% 6.7% !important;
+    --text-000: 40.0 62.5% 90.6% !important;
+    --text-100: 40.0 62.5% 90.6% !important;
+    --text-200: 40.5 36.4% 78.4% !important;
+    --text-300: 40.5 36.4% 78.4% !important;
+    --text-400: 105.0 12.3% 68.2% !important;
+    --text-500: 105.0 12.3% 68.2% !important;
+    --border-100: 43.3 59.2% 79.8% !important;
+    --border-200: 43.3 59.2% 79.8% !important;
+    --border-300: 43.3 59.2% 79.8% !important;
+    --border-400: 43.3 59.2% 79.8% !important;
+    --accent-000: 40.2 74.3% 66.5% !important;
+    --accent-100: 154.5 46.5% 30.8% !important;
+    --accent-200: 154.5 46.5% 30.8% !important;
+    --accent-900: 159.6 44.6% 22.0% !important;
+    --danger-000: 3.5 100.0% 79.6% !important;
+    --danger-100: 1.6 62.0% 53.5% !important;
+    --danger-200: 1.6 62.0% 53.5% !important;
+    --danger-900: 358.1 52.1% 23.7% !important;
+    --warning-000: 41.4 85.5% 59.4% !important;
+    --warning-100: 38.9 89.5% 37.5% !important;
+    --warning-200: 38.9 89.5% 37.5% !important;
+    --warning-900: 40.3 70.7% 16.1% !important;
+    --success-000: 106.3 52.9% 65.9% !important;
+    --success-100: 101.3 49.7% 36.7% !important;
+    --success-200: 101.3 49.7% 36.7% !important;
+    --success-900: 123.9 45.1% 20.0% !important;
+    --pictogram-100: 159.6 35.3% 26.1% !important;
+    --pictogram-200: 157.3 39.1% 22.5% !important;
+    --pictogram-300: 160.5 45.3% 18.6% !important;
+    --pictogram-400: 164.2 51.4% 14.5% !important;
+    --df-z0: 166.7 52.9% 6.7% !important;
+    --df-z1: 164.4 47.4% 11.2% !important;
+    --df-z2: 165.0 50.0% 9.4% !important;
+    --df-z3: 164.2 51.4% 14.5% !important;
+    --df-z4: 160.5 45.3% 18.6% !important;
+    --df-z5: 160.0 36.5% 29.0% !important;
+    --df-z6: 105.0 12.3% 68.2% !important;
+    --cds-page-bg: #0f2a23 !important;
+    --cds-surface-0: #0f2a23 !important;
+    --cds-surface-1: #12382e !important;
+    --cds-surface-2: #12382e !important;
+    --cds-surface-panel: #12382e !important;
+    --cds-surface-3: #1a4537 !important;
+    --cds-surface-popover: #1a4537 !important;
+    --surface-primary: #0f2a23 !important;
+    --surface-primary-elevated: #12382e !important;
+    --surface-panel: #12382e !important;
+    --surface-panel-elevated: #1a4537 !important;
+    --surface-popover: #1a4537 !important;
+    --surface-toast: #1a4537 !important;
+    --surface-prompt-blur: #12382e !important;
+    --surface-prompt-focus-hover: #12382e !important;
+    --df-sidebar-bg: #0c241e !important;
+    --df-bg-page: #0f2a23 !important;
+    --cds-neutral-0: #081a16 !important;
+    --cds-neutral-10: #0c241e !important;
+    --cds-neutral-20: #0c241e !important;
+    --cds-neutral-30: #0f2a23 !important;
+    --cds-neutral-40: #0f2a23 !important;
+    --cds-neutral-50: #12382e !important;
+    --cds-neutral-60: #12382e !important;
+    --cds-neutral-70: #12382e !important;
+    --cds-neutral-80: #1a4537 !important;
+    --cds-neutral-90: #1a4537 !important;
+    --cds-neutral-100: #1a4537 !important;
+    --cds-neutral-150: #23503f !important;
+    --cds-neutral-200: #2f6553 !important;
+    --cds-neutral-250: #3d7361 !important;
+    --cds-neutral-300: #4d8070 !important;
+    --cds-neutral-350: #5f8e7e !important;
+    --cds-neutral-400: #769b8a !important;
+    --cds-neutral-450: #a9b8a4 !important;
+    --cds-neutral-500: #a9b8a4 !important;
+    --cds-neutral-550: #b7c0a9 !important;
+    --cds-neutral-600: #c5c6ad !important;
+    --cds-neutral-650: #d1cbb1 !important;
+    --cds-neutral-700: #dccfb4 !important;
+    --cds-neutral-750: #e6dac2 !important;
+    --cds-neutral-800: #eee3cd !important;
+    --cds-neutral-900: #f6ecd8 !important;
+    --cds-text-primary: #f6ecd8 !important;
+    --cds-text-secondary: #dccfb4 !important;
+    --cds-text-muted: #a9b8a4 !important;
+    --cds-text-accent: #e9bf6a !important;
+    --cds-text-danger: #ff9d97 !important;
+    --cds-text-success: #8fd67a !important;
+    --cds-text-warning: #f0b93f !important;
+    --cds-fill-primary: #f6ecd8 !important;
+    --cds-fill-primary-hover: #dccfb4 !important;
+    --cds-on-primary: #0f2a23 !important;
+    --cds-fill-accent: #2a7354 !important;
+    --cds-fill-accent-hover: #33855f !important;
+    --cds-on-accent: #ffffff !important;
+    --cds-bg-accent: #1f5140 !important;
+    --cds-border-accent: #3d7a60 !important;
+    --cds-radio-group-card-selected: #1f5140 !important;
+    --cds-bg-danger: #5c1d1f !important;
+    --cds-bg-success: #1c4a1f !important;
+    --cds-bg-warning: #46330c !important;
+    --cds-bg-user-message: #9c232c !important;
+    --ui-user-message-background: #9c232c !important;
+    --df-surface-primary: var(--cds-page-bg) !important;
+    --df-hover: rgb(246 236 216 / 0.07) !important;
+    --df-selected: rgb(246 236 216 / 0.14) !important;
+    --cds-border: rgb(234 217 173 / 0.16) !important;
+    --cds-border-strong: rgb(234 217 173 / 0.28) !important;
+  }
+
+  :root[data-cozy-skin='christmas'] {
+    --cozy-gold: #e9bf6a;
+    --cozy-serif: ui-serif, Georgia, 'Times New Roman', serif;
+    color-scheme: dark;
+    background: #0f2a23 !important;
+  }
+
+  /* The picture, behind everything */
+  :root[data-cozy-skin='christmas'] > cozy-backdrop {
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    display: block;
+    overflow: hidden;
+    pointer-events: none;
+  }
+  :root[data-cozy-skin='christmas'] > cozy-backdrop::after {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(rgb(8 26 22 / 0.2) 65%, rgb(8 26 22 / 0.78) 96%);
+  }
+  :root[data-cozy-skin='christmas'][data-cozy-page='dim'] > cozy-backdrop::after {
+    background: rgb(12 38 32 / 0.86);
+  }
+  :root[data-cozy-skin='christmas'] :is(body, [data-cozy-clear]) {
+    background: transparent !important;
+  }
+
+  /* Sidebar: dark green glass */
+  :root[data-cozy-skin='christmas'] :is(.dframe-sidebar, [data-testid='sidebar']) {
+    background: rgb(12 36 30 / 0.93) !important;
+  }
+  :root[data-cozy-skin='christmas'] [data-testid='chat-header'],
+  :root[data-cozy-skin='christmas'] [data-testid='chat-header']:is(::before, ::after) {
+    background: transparent !important;
+  }
+
+  /* Small print that lies right on the picture */
+  :root[data-cozy-skin='christmas']:is([data-cozy-page='home'], [data-cozy-page='chat']) main {
+    text-shadow: 0 1px 3px rgb(4 16 14 / 0.85);
+  }
+  :root[data-cozy-skin='christmas']:is([data-cozy-page='home'], [data-cozy-page='chat']) main
+    :is(.font-claude-response, [data-user-message-bubble='true'], .rounded-composer, button, pre) {
+    text-shadow: none;
+  }
+
+  /* Your messages: red wrapping paper with a gold edge */
+  :root[data-cozy-skin='christmas'] [data-user-message-bubble='true'] {
+    background: #9c232c !important;
+    color: #fff6e6 !important;
+    border-radius: 18px 18px 4px 18px !important;
+    box-shadow: 0 0 0 2px var(--cozy-gold), 0 4px 14px rgb(0 0 0 / 0.35) !important;
+  }
+  :root[data-cozy-skin='christmas'] [data-testid='user-message'],
+  :root[data-cozy-skin='christmas'] [data-testid='user-message'] :is(p, li) {
+    color: #fff6e6 !important;
+    font-family: var(--cozy-serif) !important;
+  }
+
+  /* Claude's answers: a fir green card. The first two shadows are the card, the next two its edge */
+  :root[data-cozy-skin='christmas'] .font-claude-response:not(.font-claude-response *, :empty) {
+    background: #12382e !important;
+    border-radius: 6px;
+    box-shadow:
+      -9px 0 0 7px #12382e,
+      9px 0 0 7px #12382e,
+      -9px 0 0 8px #3d7a60,
+      9px 0 0 8px #3d7a60 !important;
+  }
+  :root[data-cozy-skin='christmas'] .font-claude-response,
+  :root[data-cozy-skin='christmas'] .font-claude-response
+    :is(.font-claude-response-body, .font-claude-response-title, p, li, td, th, h1, h2, h3, h4, blockquote) {
+    font-family: var(--cozy-serif) !important;
+  }
+  :root[data-cozy-skin='christmas'] .font-claude-response :is(h1, h2, h3, h4) {
+    color: var(--cozy-gold) !important;
+  }
+
+  /* The message box: a thin gold edge, brighter while you type */
+  :root[data-cozy-skin='christmas'] .rounded-composer {
+    background: #1a4537 !important;
+    box-shadow: 0 0 0 1px rgb(233 191 106 / 0.55), 0 6px 24px rgb(0 0 0 / 0.35) !important;
+  }
+  :root[data-cozy-skin='christmas'] .rounded-composer:focus-within {
+    box-shadow: 0 0 0 1.5px var(--cozy-gold), 0 6px 28px rgb(233 191 106 / 0.18) !important;
+  }
+  /* In a chat, messages scroll away under the box: a soft-edged patch hides them, as the site's own does */
+  :root[data-cozy-skin='christmas'][data-cozy-page='chat'] [data-chat-input-container] {
+    background: linear-gradient(transparent, #0b211c 45%) !important;
+    box-shadow: 0 44px 20px 20px #0b211c !important;
+  }
+
+  /* With the site's light theme, code has dark letters: give it cream paper */
+  :root[data-cozy-skin='christmas'][data-mode='light'] pre {
+    background: #f6ecd8 !important;
+    color: #2b2a20 !important;
+  }
+  :root[data-cozy-skin='christmas'][data-mode='light'] iframe {
+    color-scheme: light;
+  }
+
+  :root[data-cozy-skin='christmas'] ::selection {
+    background: rgb(233 191 106 / 0.4);
+  }
+}

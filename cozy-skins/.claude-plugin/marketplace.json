@@ -1,0 +1,12 @@
+{
+  "name": "cozy-skins",
+  "owner": { "name": "Cozy Skins" },
+  "description": "Seasonal skins for the Code tab of the Claude desktop app",
+  "plugins": [
+    {
+      "name": "cozy-skins",
+      "source": "./plugins/cozy-skins",
+      "description": "Dress up the Code tab for the season. First skin: Christmas."
+    }
+  ]
+}

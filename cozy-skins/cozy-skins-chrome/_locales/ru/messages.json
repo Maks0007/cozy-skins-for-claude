@@ -1,0 +1,26 @@
+{
+  "description": {
+    "message": "Праздничные скины для claude.ai: фон, цвета и рамки сообщений. Неофициальный фанатский проект, не от Anthropic."
+  },
+  "skin": {
+    "message": "Скин"
+  },
+  "christmas": {
+    "message": "Рождество"
+  },
+  "off": {
+    "message": "Выключен"
+  },
+  "snow": {
+    "message": "Падающий снег"
+  },
+  "hint": {
+    "message": "Лучше всего смотрится с тёмной темой в настройках Claude."
+  },
+  "open": {
+    "message": "Открыть claude.ai"
+  },
+  "unofficial": {
+    "message": "Неофициальный фанатский проект, не от Anthropic."
+  }
+}
